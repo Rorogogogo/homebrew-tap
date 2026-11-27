@@ -1,25 +1,25 @@
 class Keymule < Formula
   desc "Let AI coding agents use your API tokens and passwords without ever seeing them"
   homepage "https://github.com/Rorogogogo/keymule"
-  version "0.20.0"
+  version "0.21.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Rorogogogo/keymule/releases/download/v0.20.0/keymule-aarch64-apple-darwin.tar.xz"
-      sha256 "47aa3efd3d283924f64e2039bfe8c8c6dd7fa65ff4b48c10ccca465a5b8539b1"
+      url "https://github.com/Rorogogogo/keymule/releases/download/v0.21.0/keymule-aarch64-apple-darwin.tar.xz"
+      sha256 "1165ca2ea95c148306f0ee8d273b548bf899c0084495003857c79f0feccb2584"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Rorogogogo/keymule/releases/download/v0.20.0/keymule-x86_64-apple-darwin.tar.xz"
-      sha256 "bf354564d1df08345b59c161c33ed6e49105708124f22f10906f2f6036041324"
+      url "https://github.com/Rorogogogo/keymule/releases/download/v0.21.0/keymule-x86_64-apple-darwin.tar.xz"
+      sha256 "70ac8caf7e60dd23886cf51d6f115b8407bf98add1d1b93ea654c04d2ee7aeb1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Rorogogogo/keymule/releases/download/v0.20.0/keymule-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "8be3ee9973957fd29a7fe0fc7dd9ec136f8377887c34debfe27227c9450b1af8"
+      url "https://github.com/Rorogogogo/keymule/releases/download/v0.21.0/keymule-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "97e63781e007f1f91dcaed093c4fbde75ae63e04dd02b7169c3e0a60fd8cd7d5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Rorogogogo/keymule/releases/download/v0.20.0/keymule-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "f11ea9e0c1d381de2da99509f2ac3339b8e9194a4bcadafb3170a7cc3d525f3f"
+      url "https://github.com/Rorogogogo/keymule/releases/download/v0.21.0/keymule-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "9ff57b3199820358ed5a5d3d436ab8e748c8d48cd4aad64b9eb3fccf8f8b101d"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
